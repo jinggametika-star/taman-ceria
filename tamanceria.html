@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link rel="stylesheet" href="tamanceria.css"> 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taman Ceria — Belajar Sambil Bermain untuk Anak TK</title>
+  <!-- Menghubungkan ke file CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🌈 Taman Ceria</h1>
+    <p>Belajar Huruf, Angka, Warna & Hewan Sambil Bermain!</p>
+  </header>
+
+  <div class="container">
+    <!-- MENU TAB -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="huruf">🔤 Huruf</button>
+      <button class="tab-btn" data-tab="angka">🔢 Angka</button>
+      <button class="tab-btn" data-tab="warna">🎨 Warna</button>
+      <button class="tab-btn" data-tab="hewan">🦁 Hewan</button>
+      <button class="tab-btn" data-tab="kuis">⭐ Kuis Seru</button>
+    </div>
+
+    <!-- PANEL HURUF -->
+    <div class="panel active" id="huruf">
+      <h2>Belajar Huruf A – Z</h2>
+      <p class="hint">Klik kartunya untuk mendengar suaranya! 🔊</p>
+      <div class="grid" id="gridHuruf"></div>
+    </div>
+
+    <!-- PANEL ANGKA -->
+    <div class="panel" id="angka">
+      <h2>Belajar Angka 1 – 10</h2>
+      <p class="hint">Klik angkanya untuk belajar berhitung! 🔊</p>
+      <div class="grid-big" id="gridAngka"></div>
+    </div>
+
+    <!-- PANEL WARNA -->
+    <div class="panel" id="warna">
+      <h2>Mengenal Warna</h2>
+      <p class="hint">Klik lingkarannya untuk mendengar nama warna! 🔊</p>
+      <div class="grid-big" id="gridWarna"></div>
+    </div>
+
+    <!-- PANEL HEWAN -->
+    <div class="panel" id="hewan">
+      <h2>Mengenal Hewan</h2>
+      <p class="hint">Klik gambarnya untuk mendengar nama hewan! 🔊</p>
+      <div class="grid-big" id="gridHewan"></div>
+    </div>
+
+    <!-- PANEL KUIS -->
+    <div class="panel" id="kuis">
+      <h2>Kuis Tebak Gambar ⭐</h2>
+      <p class="hint">Pilih jawaban yang benar ya!</p>
+      <div class="quiz-box">
+        <div class="score-badge">Skor Kamu: <span id="skor">0</span></div>
+        <div class="quiz-emoji" id="quizEmoji">🐱</div>
+        <div class="quiz-question" id="quizQuestion">Hewan apakah ini?</div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+        <button class="btn-next" id="btnNext">Pertanyaan Berikutnya ➜</button>
+      </div>
+    </div>
+
+    <footer>
+      Dibuat dengan ❤️ untuk anak-anak Indonesia belajar sambil bermain.
+    </footer>
+  </div>
+
+  <!-- Menghubungkan ke file JavaScript -->
+  <script src="script.js"></script>
+  <script src="tamanceria.js"></script>
+</body>
+</html>
